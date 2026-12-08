@@ -1,0 +1,10 @@
+Pasta 371
+Bread 265
+Honey 304
+Oats 379
+Rice 365
+Milk 61
+Banana 89
+Pork 143
+Chicken 120
+
