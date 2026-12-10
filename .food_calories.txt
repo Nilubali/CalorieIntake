@@ -1,0 +1,17 @@
+pasta 371 protein 13 carbs 74.7 fats 1.5
+bread 265 protein 9.4 carbs 49 fats 3.2
+honey 304 protein 0.3 carbs 82.4 fats 0
+oats 379 protein 13.2 carbs 67.7 fats 6.5
+rice 365 protein 7 carbs 80 fats 1
+milk 61 protein 3.2 carbs 4.8 fats 3.3
+banana 89 protein 1.1 carbs 22.8 fats 0.3
+pork 143 protein 20.5 carbs 0 fats 5.4
+chicken 120 protein 22.5 carbs 0 fats 2.6
+peanutbutter 588 protein 22 carbs 24 fats 50
+seeds 600 protein 20.8 carbs 20 fats 51.5
+egg 8000 protein 630 carbs 40 fats 500
+cola 40000 protein 0 carbs 10600 fats 0
+triplecheeseburger 55000 protein 3200 carbs 3500 fats 2800
+smallfries 22000 protein 300 carbs 2900 fats 1100
+sugar 385 protein 0 carbs 100 fats 0
+
